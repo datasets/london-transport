@@ -1,12 +1,12 @@
 {
-  "bytes": 35506,
+  "bytes": 35596,
   "count_of_rows": 221,
-  "hash": "d71d2e3cc1085ad3dee26552570ffbdc",
+  "hash": "8b4b482afbaaba9a6cf72d8a7c600c2f",
   "name": "london-public-transport",
   "profile": "data-package",
   "resources": [
     {
-      "bytes": 35506,
+      "bytes": 35596,
       "dialect": {
         "caseSensitiveHeader": false,
         "delimiter": ",",
@@ -18,7 +18,7 @@
       },
       "encoding": "utf-8",
       "format": "csv",
-      "hash": "8c0a77ef78cd6521e50cabbbe5608318",
+      "hash": "626923bcc817660d1d5a001f619e5fe0",
       "name": "london-public-transport",
       "path": "data/public-transport-journeys.csv",
       "profile": "tabular-data-resource",
