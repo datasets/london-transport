@@ -1,7 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/london-transport"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-London public journeys by type of transport - this dataset was scrapped from 
-[London data](https://data.london.gov.uk)
+London's buses carried about 1.8 billion journeys in the year to March 2026, a fifth fewer than before the pandemic; the Tube is down by about an eighth. The data counts journeys on every Transport for London mode, from buses and the Underground to trams and the cable car, in each four-week period since 2010. Source: [London Datastore](https://data.london.gov.uk).
 
 The data is updated monthly by a scheduled GitHub Actions job.
 

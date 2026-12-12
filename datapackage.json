@@ -1,7 +1,7 @@
 {
   "name": "london-transport",
-  "title": "London public journeys by type of transport",
-  "description": "Number of journeys on London's public transport network by TfL reporting period and transport mode.",
+  "title": "London public transport journeys by mode since 2010",
+  "description": "London's buses carried about 1.8 billion journeys in the year to March 2026, a fifth fewer than before the pandemic; the Tube is down by about an eighth. The data counts journeys on every Transport for London mode, from buses and the Underground to trams and the cable car, in each four-week period since 2010.",
   "profile": "data-package",
   "licenses": [
     {
@@ -29,62 +29,62 @@
         "fields": [
           {
             "name": "Period and Financial year",
-            "type": "any",
+            "type": "string",
             "format": "default"
           },
           {
             "name": "Reporting Period",
-            "type": "any",
+            "type": "integer",
             "format": "default"
           },
           {
             "name": "Days in period",
-            "type": "any",
+            "type": "integer",
             "format": "default"
           },
           {
             "name": "Period beginning",
-            "type": "any",
+            "type": "datetime",
             "format": "default"
           },
           {
             "name": "Period ending",
-            "type": "any",
+            "type": "datetime",
             "format": "default"
           },
           {
             "name": "Bus journeys (m)",
-            "type": "any",
+            "type": "number",
             "format": "default"
           },
           {
             "name": "Underground journeys (m)",
-            "type": "any",
+            "type": "number",
             "format": "default"
           },
           {
             "name": "DLR Journeys (m)",
-            "type": "any",
+            "type": "number",
             "format": "default"
           },
           {
             "name": "Tram Journeys (m)",
-            "type": "any",
+            "type": "number",
             "format": "default"
           },
           {
             "name": "Overground Journeys (m)",
-            "type": "any",
+            "type": "number",
             "format": "default"
           },
           {
             "name": "London Cable Car Journeys (m)",
-            "type": "any",
+            "type": "number",
             "format": "default"
           },
           {
             "name": "TfL Rail Journeys (m)",
-            "type": "any",
+            "type": "number",
             "format": "default"
           }
         ],
@@ -100,5 +100,94 @@
     "refresh": "monthly",
     "workflow": ".github/workflows/actions.yml"
   },
-  "status": "monitored"
+  "status": "monitored",
+  "views": [
+    {
+      "name": "bus-and-tube",
+      "title": "London's buses still carry a fifth fewer passengers than before the pandemic",
+      "resourceName": "london-public-transport",
+      "specType": "plot",
+      "spec": {
+        "dateFields": [
+          "Period beginning"
+        ],
+        "height": 400,
+        "marginLeft": 48,
+        "x": {
+          "label": null
+        },
+        "y": {
+          "grid": true,
+          "label": "Journeys per four-week period (millions)",
+          "domain": [
+            0,
+            220
+          ]
+        },
+        "marks": [
+          {
+            "type": "line",
+            "x": "Period beginning",
+            "y": "Underground journeys (m)",
+            "stroke": "#8b929d",
+            "tip": true
+          },
+          {
+            "type": "line",
+            "x": "Period beginning",
+            "y": "Bus journeys (m)",
+            "stroke": "#111827",
+            "tip": true
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "d": "2012-06-01",
+                "v": 200,
+                "label": "Bus"
+              }
+            ],
+            "x": "d",
+            "y": "v",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "d": "2012-06-01",
+                "v": 75,
+                "label": "Underground"
+              }
+            ],
+            "x": "d",
+            "y": "v",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "start"
+          },
+          {
+            "type": "text",
+            "staticData": [
+              {
+                "d": "2020-04-01",
+                "v": 5.7,
+                "label": "April 2020: Tube down 95%"
+              }
+            ],
+            "x": "d",
+            "y": "v",
+            "text": "label",
+            "fontSize": 11,
+            "textAnchor": "start",
+            "dx": 8,
+            "dy": -4
+          }
+        ]
+      }
+    }
+  ]
 }
