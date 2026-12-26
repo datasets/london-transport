@@ -13,7 +13,7 @@ The dataset is inside data folder. The data presents number of journeys on the p
 * Overground and Tram journeys are based on automatic on-carriage passenger counts. 
 * Reliable Overground journey numbers have only been available since October 2010.
 
-The Emirates Air Line cable car service began 28 June 2012.
+The cable car opened on 28 June 2012 as the Emirates Air Line. It is now called the London Cable Car.
 
 ### Preparation
 
