@@ -12,9 +12,8 @@
   ],
   "sources": [
     {
-      "name": "London Datastore",
-      "path": "https://data.london.gov.uk",
-      "title": "London Datastore"
+      "title": "London Datastore, public transport journeys by type of transport (Transport for London)",
+      "path": "https://data.london.gov.uk/download/public-transport-journeys-type-transport/a7a69c22-150c-49f3-a1fd-90d4c24d98d4/tfl-journeys-type.xls"
     }
   ],
   "resources": [
@@ -85,7 +84,8 @@
           {
             "name": "TfL Rail Journeys (m)",
             "type": "number",
-            "format": "default"
+            "format": "default",
+            "description": "Millions of journeys on TfL Rail, renamed the Elizabeth line in May 2022"
           }
         ],
         "missingValues": [

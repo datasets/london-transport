@@ -1,4 +1,4 @@
-import datetime
+import requests
 
 from dataflows import Flow, load, dump_to_path, PackageWrapper, ResourceWrapper,printer
 
@@ -17,13 +17,16 @@ def set_format_and_name(package: PackageWrapper):
 
 def filter_rows_journeys(rows):
     for row in rows:
-        if row['Bus journeys (m)'] != '':
+        # Periods still to come are listed in the source with no figures
+        if row['Bus journeys (m)'] not in ('', None):
             yield row
 
 def london_underground_journeys(link):
+    session = requests.Session()
+    session.headers['User-Agent'] = 'datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)'
     Flow(
         load(link,
-             sheet=2, engine='openpyxl', format='xlsx'),
+             sheet=2, engine='openpyxl', format='xlsx', http_session=session),
         filter_rows_journeys,
         set_format_and_name,
         dump_to_path('data'),
