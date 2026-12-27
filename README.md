@@ -1,6 +1,6 @@
 <a className="gh-badge" href="https://datahub.io/core/london-transport"><img src="https://badgen.net/badge/icon/View%20on%20datahub.io/orange?icon=https://datahub.io/datahub-cube-badge-icon.svg&label&scale=1.25" alt="badge" /></a>
 
-London's buses carried about 1.8 billion journeys in the year to March 2026, a fifth fewer than before the pandemic; the Tube is down by about an eighth. The data counts journeys on Transport for London's buses, Underground, DLR, trams, Overground, Elizabeth line and cable car in each four-week period since 2010, or since the service opened or was first counted. Source: [London Datastore, journeys by type of transport](https://data.london.gov.uk/download/public-transport-journeys-type-transport/a7a69c22-150c-49f3-a1fd-90d4c24d98d4/tfl-journeys-type.xls) (Excel file).
+London's buses carried about 1.8 billion journeys in the year to March 2026, a fifth fewer than before the pandemic; the Tube is down by about an eighth. The data counts journeys by bus, Tube, DLR, tram, Overground, Elizabeth line and cable car in each four-week period since 2010. Source: [London Datastore, journeys by type of transport](https://data.london.gov.uk/download/public-transport-journeys-type-transport/a7a69c22-150c-49f3-a1fd-90d4c24d98d4/tfl-journeys-type.xls) (Excel file).
 
 The data is updated monthly by a scheduled GitHub Actions job.
 

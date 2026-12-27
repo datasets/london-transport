@@ -1,7 +1,7 @@
 {
   "name": "london-transport",
   "title": "London public transport journeys by mode since 2010",
-  "description": "London's buses carried about 1.8 billion journeys in the year to March 2026, a fifth fewer than before the pandemic; the Tube is down by about an eighth. The data counts journeys on Transport for London's buses, Underground, DLR, trams, Overground, Elizabeth line and cable car in each four-week period since 2010, or since the service opened or was first counted.",
+  "description": "London's buses carried about 1.8 billion journeys in the year to March 2026, a fifth fewer than before the pandemic; the Tube is down by about an eighth. The data counts journeys by bus, Tube, DLR, tram, Overground, Elizabeth line and cable car in each four-week period since 2010.",
   "profile": "data-package",
   "licenses": [
     {
